@@ -1,7 +1,19 @@
 export function safeGet<T>(key: string, fallback: T): T {
   try {
     const val = localStorage.getItem(key);
-    return val ? (JSON.parse(val) as T) : fallback;
+    if (!val) return fallback;
+    const parsed: unknown = JSON.parse(val);
+    if (parsed === null && fallback !== null) return fallback;
+    if (Array.isArray(fallback) && !Array.isArray(parsed)) return fallback;
+    if (
+      typeof fallback === 'object' &&
+      fallback !== null &&
+      !Array.isArray(fallback) &&
+      (typeof parsed !== 'object' || parsed === null || Array.isArray(parsed))
+    ) {
+      return fallback;
+    }
+    return parsed as T;
   } catch {
     return fallback;
   }
