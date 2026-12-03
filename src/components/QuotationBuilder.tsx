@@ -1,6 +1,6 @@
 import { Fragment, useMemo, useState } from 'react';
 import { I18nStrings } from '../data/i18n';
-import { BRAND_LOGO_URL, PRODUCTS } from '../data/products';
+import { PRODUCTS } from '../data/products';
 import {
   QuotationFormMode,
   QuotationItem,
@@ -8,7 +8,7 @@ import {
   SavedQuotation,
 } from '../types';
 import { fmtMoney } from '../utils/storage';
-import { ResilientImage } from './ResilientImage';
+import { BrandLogo } from './BrandLogo';
 
 interface QuotationBuilderProps {
   t: I18nStrings;
@@ -309,13 +309,7 @@ export function QuotationBuilder({
         >
           {/* Company Letterhead */}
           <div className="flex items-center gap-3.5 pb-1">
-            <ResilientImage
-              src={BRAND_LOGO_URL}
-              alt="S&F SiamFeedAndFood Logo"
-              fallbackLabel="S&F"
-              fallbackIcon="storefront"
-              className="w-16 h-16 rounded-full object-cover border-2 border-[#EAB308] shrink-0"
-            />
+            <BrandLogo className="w-16 h-16" />
             <div className="min-w-0">
               <h3 className="font-headline text-title-md sm:text-title-lg font-bold text-slate-900 leading-tight">
                 {t.companyFullName}

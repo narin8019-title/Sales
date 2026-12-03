@@ -1,7 +1,6 @@
-import { BRAND_LOGO_URL } from '../data/products';
 import { I18nStrings } from '../data/i18n';
 import { Language, TabKey, UserAccount } from '../types';
-import { ResilientImage } from './ResilientImage';
+import { BrandLogo } from './BrandLogo';
 
 interface HeaderProps {
   lang: Language;
@@ -44,13 +43,7 @@ export function Header({
         <div className="max-w-7xl mx-auto px-4 md:px-6 py-3 flex items-center justify-between gap-3">
           {/* Brand Identity */}
           <div className="flex items-center gap-3 min-w-0">
-            <ResilientImage
-              src={BRAND_LOGO_URL}
-              alt={t.brandName}
-              fallbackLabel="S&F"
-              fallbackIcon="storefront"
-              className="w-11 h-11 rounded-full object-cover border-2 border-brand-yellow-container shrink-0 bg-surface-container-lowest"
-            />
+            <BrandLogo className="w-11 h-11 shadow-sm" />
             <div className="min-w-0">
               <div className="flex items-center gap-2">
                 <h1 className="font-headline text-title-lg text-on-primary truncate">
