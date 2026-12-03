@@ -1,0 +1,6 @@
+{
+  "name": "Kai Num Chok — Wholesale Poultry & Quotation",
+  "description": "ระบบเลือกซื้อสินค้าชิ้นส่วนไก่สดและสร้างใบเสนอราคาสำหรับบริษัท ไก่นำโชค จำกัด (สยามฟีดแอนด์ฟู้ด) รองรับ 3 ภาษา (ไทย / EN / มြန်မာ)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

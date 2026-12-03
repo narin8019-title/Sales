@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #A20513;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #C62828;
+  --color-on-primary-container: #FFE0DD;
+  --color-secondary: #785A00;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FDC425;
+  --color-on-secondary-container: #6D5200;
+  --color-tertiary: #9B1D1C;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #BD3631;
+  --color-on-tertiary-container: #FFE0DD;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-background: #FFF8F7;
+  --color-on-background: #271816;
+  --color-surface: #FFF8F7;
+  --color-surface-dim: #F0D4D0;
+  --color-surface-bright: #FFF8F7;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #FFF0EF;
+  --color-surface-container: #FFE9E6;
+  --color-surface-container-high: #FFE2DE;
+  --color-surface-container-highest: #F9DCD9;
+  --color-on-surface: #271816;
+  --color-surface-variant: #FFDAD6;
+  --color-on-surface-variant: #5B403D;
+  --color-outline: #8F706C;
+  --color-outline-variant: #E4BEBA;
+  --color-inverse-surface: #3E2C2A;
+  --color-inverse-on-surface: #FFEDEA;
+  --color-inverse-primary: #FFB4AC;
+  --color-brand-yellow: #686000;
+  --color-on-brand-yellow: #FFFFFF;
+  --color-brand-yellow-container: #F8E527;
+  --color-on-brand-yellow-container: #1F1C00;
+  --color-brand-red: #C0000D;
+  --color-on-brand-red: #FFFFFF;
+  --color-brand-red-container: #FFDAD5;
+  --color-on-brand-red-container: #410001;
+  --color-success: #006D30;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #95F8A7;
+  --color-on-success-container: #00210A;
+  --color-expense: #B91C1C;
+  --color-on-expense: #FFFFFF;
+  --color-expense-container: #FFDAD6;
+  --color-on-expense-container: #410002;
+
+  --font-display: "Wix Madefor Display", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-headline: "Wix Madefor Display", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-title: "Instrument Sans", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-body: "Instrument Sans", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-label: "Instrument Sans", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-title-lg {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+  }
+  .text-mono-md {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  #quotation-paper {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+}
